@@ -93,3 +93,7 @@ hl.bind("SUPER + SHIFT + M", hl.dsp.exec_cmd("kitty --class music-viz -e cava"))
 hl.bind("XF86AudioPlay", hl.dsp.exec_cmd("playerctl play-pause || mpc toggle"))
 hl.bind("XF86AudioNext", hl.dsp.exec_cmd("playerctl next || mpc next"))
 hl.bind("XF86AudioPrev", hl.dsp.exec_cmd("playerctl previous || mpc prev"))
+
+-- Minimize / Scratchpad (SUPER + H & SUPER + SHIFT + H)
+hl.bind("SUPER + H", hl.dsp.exec_cmd("hyprctl dispatch movetoworkspacesilent special:minimized"))
+hl.bind("SUPER + SHIFT + H", hl.dsp.exec_cmd("hyprctl dispatch togglespecialworkspace minimized"))

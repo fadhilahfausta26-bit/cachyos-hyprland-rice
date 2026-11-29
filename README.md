@@ -2,6 +2,14 @@
 
 Konfigurasi pribadi **Hyprland** di **CachyOS**, dioptimalkan agar ringan untuk spesifikasi **ASUS E410KA** (Intel Pentium, 4 GB RAM).
 
+## Preview
+
+![Main Desktop](assets/utama.png)
+
+| Music Visualizer (`ncmpcpp` + `cava`) | Terminal Tools (`yazi` + `btop`) |
+| :---: | :---: |
+| ![Music Preview](assets/musik.png) | ![Yazi & Btop Preview](assets/yazi-btop.png) |
+
 ## Spesifikasi & Komponen Utama
 
 - **OS:** CachyOS (Arch-based)
@@ -27,6 +35,7 @@ Konfigurasi pribadi **Hyprland** di **CachyOS**, dioptimalkan agar ringan untuk 
 │   ├── fish/          # Konfigurasi Fish shell
 │   ├── hypr/          # Konfigurasi utama Hyprland, modules (.lua), & hyprlock
 │   └── waybar/        # Layout & styling status bar Waybar
+├── assets/            # Tangkapan layar preview desktop, musik, & terminal
 ├── wallpapers/        # Koleksi wallpaper (AR15.png & UMP.png)
 └── README.md
 ```
