@@ -44,27 +44,10 @@
 ## 🛠️ Tools & Aplikasi Harian
 
 - **Terminal & Shell:** Kitty + Fish Shell
-- **TUI Utilities:** `yazi` (file manager), `btop` (resource monitor), `ncmpcpp` & `cava` (audio visualizer)
+- **TUI Utilities:** `yazi` (TUI file manager), `btop` (resource monitor), `ncmpcpp` & `cava` (audio visualizer)
+- **GUI File Manager & Cloud:** Lumen + `rclone` (auto-mount Google Drive)
 - **Code Editor:** Zed & VS Code
 - **Web Browser:** Zen Browser
-- **GUI File Manager & Cloud:** Thunar + `rclone` (auto-mount Google Drive)
-
----
-
-## ⌨️ Pintasan Utama (Keybindings)
-
-| Shortcut | Fungsi |
-| :--- | :--- |
-| `Super + Enter` | Buka Terminal |
-| `Super + Space` | Buka App Launcher (Rofi) |
-| `Super + V` | Toggle mode *Floating* (mengambang) |
-| `Super + Klik Kanan` | Ubah ukuran jendela (*Resize*) |
-| `Super + Klik Kiri` | Geser posisi jendela (*Move*) |
-| `Super + H` | Sembunyikan jendela ke *scratchpad* (`minimized`) |
-| `Super + Shift + H` | Tampilkan / tutup laci `minimized` |
-| `Super + M` | Buka pemutar musik (`ncmpcpp` + `cava`) |
-| `Super + Shift + S` | Screenshot area pilihan ke `~/Pictures/Screenshots` + Clipboard |
-| `Super + Escape` | Buka Power Menu (Lock, Logout, Reboot, Shutdown) |
 
 ---
 
