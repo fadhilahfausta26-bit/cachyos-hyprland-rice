@@ -78,7 +78,10 @@ hl.bind("XF86AudioPlay", hl.dsp.exec_cmd("playerctl play-pause"), { locked = tru
 hl.bind("XF86AudioPrev", hl.dsp.exec_cmd("playerctl previous"), { locked = true })
 
 -- Power Menu (SUPER + Escape)
-hl.bind("SUPER + Escape", hl.dsp.exec_cmd("noctalia msg session menu"))
+hl.bind("SUPER + Escape", hl.dsp.exec_cmd([[test -x ~/.local/bin/tactical-powermenu && ~/.local/bin/tactical-powermenu || printf "Lock
+Logout
+Reboot
+Shutdown" | rofi -dmenu -p Power | xargs -I{} sh -c "case {} in Lock) hyprlock;; Logout) hyprctl dispatch exit;; Reboot) systemctl reboot;; Shutdown) systemctl poweroff;; esac"]]))
 
 -- Screenshot ke ~/Pictures/Screenshots + Clipboard
 hl.bind("Print", hl.dsp.exec_cmd([[sh -c 'mkdir -p ~/Pictures/Screenshots && FILE=~/Pictures/Screenshots/ss_$(date +%Y-%m-%d_%H-%M-%S).png && grim "$FILE" && wl-copy < "$FILE"']]))
